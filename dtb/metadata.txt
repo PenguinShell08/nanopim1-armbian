@@ -1,0 +1,22 @@
+=== uname ===
+Linux nanopim1 6.18.65-current-sunxi #1 SMP Mon Nov 23 15:36:46 CST 2026 armv7l GNU/Linux
+=== model ===
+FriendlyArm NanoPi M1
+=== compatible ===
+friendlyarm,nanopi-m1
+allwinner,sun8i-h3
+=== cmdline ===
+root=UUID=6fd989e5-6d25-4a7f-b8f7-8b1ea3edf766 rootwait rootfstype=ext4 splash=verbose console=ttyS0,115200 console=tty1 hdmi.audio=EDID:0 disp.screen0_output_mode=1920x1080p60 consoleblank=0 loglevel=1 ubootpart=c97629e1-01 ubootsource=mmc usb-storage.quirks=0x2537:0x1066:u,0x2537:0x1068:u video=HDMI-A-1:1920x1080@60 cma=192M  sunxi_ve_mem_reserve=0 sunxi_g2d_mem_reserve=0 sunxi_fb_mem_reserve=16 cgroup_enable=memory
+
+=== armbianEnv.txt ===
+verbosity=1
+bootlogo=false
+console=both
+disp_mode=1920x1080p60
+overlay_prefix=sun8i-h3
+rootdev=UUID=6fd989e5-6d25-4a7f-b8f7-8b1ea3edf766
+rootfstype=ext4
+extraargs=video=HDMI-A-1:1920x1080@60 cma=192M
+usbstoragequirks=0x2537:0x1066:u,0x2537:0x1068:u
+=== dtc present? ===
+/usr/bin/dtc
